@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Health Outcomes of Children in Foster Care</title>
+    <link rel="stylesheet" href="light.css">
+</head>
+
+<body>
+    <header class="hero">
+        <h1>Exploring Child Healthcare Through Foster Care Experience</h1>
+        <p>Taggie Gomtsyan • Sabine Johns</p>
+        <a href="#projects" class="btn">See Visualizations</a>
+    </header>
+
+    <section id="about" class="section">
+        <section class="text">
+        <h2>Introduction</h2>
+        <br><br>
+        <p>
+            Our research question is: “How is the health of kids who have been in foster care different from that of those who have never been in foster care, and how does that overlap with age, sex, race, and ethnicity?” 
+            The data include 5,574 children in Cincinnati who have experienced foster care and those who have not. Our variables include age, gender, race/ethnicity, median number of healthcare encounters, mental health diagnoses and chronic conditions, and the percentage reporting lifetime substance use. There are two separate tables: one for children who have experienced foster care and one for those who haven’t. For preprocessing, we merged the tables into one dataset (made a variable: Ever in Foster Care? Yes or No), split up age and gender columns into separate columns, removed rows with N = 0, since there are no observations for those, and made percentages under “% Endorsing lifetime substance use” into counts by multiplying by N, then dividing by 100.
+        </p>
+        </section>
+    </section>
+
+    <section id="projects" class="section">
+        <h2>Visualizations</h2>
+
+        <div class="project-grid">
+            <div class="project-card">
+                <h3>Visualization One</h3>
+                <!-- <p>Description of your project.</p> -->
+                <a href="#project1" class="project-btn">View</a>
+            </div>
+
+            <div class="project-card">
+                <h3>Visualization Two</h3>
+                <!-- <p>Description of your project.</p> -->
+                <a href="#project2" class="project-btn">View</a>
+            </div>
+
+            <div class="project-card">
+                <h3>Visualization Three</h3>
+                <!-- <p>Description of your project.</p> -->
+                <a href="#project3" class="project-btn">View</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- <section id="contact" class="section">
+        <h2>Contact</h2>
+        <p>Email: <strong>yourname@example.com</strong></p>
+    </section> -->
+
+    <section class="section">
+        <section id='project1'>
+            <h2>Youth who have experienced foster care are more likely <br>to have higher counts of mental health diagnoses</h2>
+            <div class="tableau-wrapper-solo">
+                <div class='tableauPlaceholder' id='viz1797003751593' style='position: relative'><noscript><a href='#'><img alt='Youth who have experienced foster care are more likely to have higher counts of mental health diagnoses ' src='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;Mi&#47;Milestone4VisualizationsScatter&#47;Scatterplot&#47;1_rss.png' style='border: none' /></a></noscript><object class='tableauViz'  style='display:none;'><param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' /> <param name='embed_code_version' value='3' /> <param name='site_root' value='' /><param name='name' value='Milestone4VisualizationsScatter&#47;Scatterplot' /><param name='tabs' value='no' /><param name='toolbar' value='yes' /><param name='static_image' value='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;Mi&#47;Milestone4VisualizationsScatter&#47;Scatterplot&#47;1.png' /> <param name='animate_transition' value='yes' /><param name='display_static_image' value='yes' /><param name='display_spinner' value='yes' /><param name='display_overlay' value='yes' /><param name='display_count' value='yes' /><param name='language' value='en-US' /><param name='filter' value='publish=yes' /></object></div>                                    <script type='text/javascript'>                                            var divElement = document.getElementById('viz1797003751593');                                            var vizElement = divElement.getElementsByTagName('object')[0];                                            vizElement.style.width='100%';                        vizElement.style.height=(divElement.offsetWidth*0.75)+'px';                                            var scriptElement = document.createElement('script');                                            scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';                    vizElement.parentNode.insertBefore(scriptElement, vizElement);                                    </script>                </div>
+            </div>
+            <section class="text-solo">
+                <br><br>
+                <p>This scatterplot shows the median number of mental health diagnoses (x-axis) alongside the median total healthcare encounters (y-axis), grouped by foster care status, which allows us to directly compare both groups and assess whether a history of foster care is associated with higher healthcare encounters and mental health burdens in order to answer our research question. Looking at the distribution, blue points (children who have never been in foster care) are more clustered at lower median counts, whereas orange points (children who have experienced foster care) are more likely to appear at higher counts. While there are some outliers (ex., blue points with high healthcare encounters), the overall pattern showcases that youth who have experienced foster care are more likely to have high counts in both variables. This can be examined more closely by toggling to focus more on the No or Yes group.</p>
+                <br><br><br>
+            </section>
+        </section>
+
+        <section id='project2'>
+            <div id="largeMainContainer">
+                <h2>Endorsing lifetime substance abuse is more common in youth who have been in foster care</h2>
+                <div id="mapSection">
+                    <div class="tableau-wrapper">
+                        <div class='tableauPlaceholder' id='viz1797198849870' style='position: relative'><noscript><a href='#'><img alt='Endorsing lifetime substance abuse is more common in youth who have been in foster care ' src='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;Mi&#47;Milestone4VisualizationsSubstance&#47;RevisedBarChart&#47;1_rss.png' style='border: none' /></a></noscript><object class='tableauViz'  style='display:none;'><param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' /> <param name='embed_code_version' value='3' /> <param name='site_root' value='' /><param name='name' value='Milestone4VisualizationsSubstance&#47;RevisedBarChart' /><param name='tabs' value='no' /><param name='toolbar' value='yes' /><param name='static_image' value='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;Mi&#47;Milestone4VisualizationsSubstance&#47;RevisedBarChart&#47;1.png' /> <param name='animate_transition' value='yes' /><param name='display_static_image' value='yes' /><param name='display_spinner' value='yes' /><param name='display_overlay' value='yes' /><param name='display_count' value='yes' /><param name='language' value='en-US' /><param name='filter' value='publish=yes' /></object></div>                <script type='text/javascript'>                    var divElement = document.getElementById('viz1797198849870');                    var vizElement = divElement.getElementsByTagName('object')[0];                    vizElement.style.width='100%';vizElement.style.height=(divElement.offsetWidth*0.75)+'px';                    var scriptElement = document.createElement('script');                    scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';                    vizElement.parentNode.insertBefore(scriptElement, vizElement);                </script>
+                    </div>
+                    <div id="usageSection">
+                        <section class="text">
+                            <br><br>
+                            <p>This visualization looks at the percent of children in each age group who endorse lifetime substance use. The x-axis breaks down usage by age, and the y-axis shows the percent of each age group who endorse substance use. Children who have been in foster care are shown in the right bar graph; those who have not are shown in the left. Using different colors for each age group allows for direct comparisons of substance use among those children who were and were not in foster care. With the interactive format of Tableau, you can see the exact percentages, but just from a static image you can see the general trend–that children with a history of being in foster care endorse lifetime substance use at higher percentages. This chart contributes to our research question by displaying health differences by age and foster care exposure. Also, it’s interesting to note that, in both charts, the percentage of those who endorse lifetime substance use drops around 14-16 years old. One would expect lifetime substance abuse to increase or stay steady with age.</p>
+                            <br><br><br>
+                        </section>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section id='project3'>
+            <div id="largeMainContainer">
+                <h2>Children who have been in foster care tend to have fewer chronic conditions</h2>
+                <div id="mapSection">
+                    <div class="tableau-wrapper">
+                        <div class='tableauPlaceholder' id='viz1797039601476' style='position: relative'><noscript><a href='#'><img alt='Children who have been in foster care tend to have fewer chronic conditions ' src='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;Mi&#47;Milestone4VisualizationsChronic&#47;StackedBarChartHorizontal&#47;1_rss.png' style='border: none' /></a></noscript><object class='tableauViz'  style='display:none;'><param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' /> <param name='embed_code_version' value='3' /> <param name='site_root' value='' /><param name='name' value='Milestone4VisualizationsChronic&#47;StackedBarChartHorizontal' /><param name='tabs' value='no' /><param name='toolbar' value='yes' /><param name='static_image' value='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;Mi&#47;Milestone4VisualizationsChronic&#47;StackedBarChartHorizontal&#47;1.png' /> <param name='animate_transition' value='yes' /><param name='display_static_image' value='yes' /><param name='display_spinner' value='yes' /><param name='display_overlay' value='yes' /><param name='display_count' value='yes' /><param name='language' value='en-US' /><param name='filter' value='publish=yes' /></object></div>                <script type='text/javascript'>                    var divElement = document.getElementById('viz1797039601476');                    var vizElement = divElement.getElementsByTagName('object')[0];                    vizElement.style.width='100%';vizElement.style.height=(divElement.offsetWidth*0.75)+'px';                    var scriptElement = document.createElement('script');                    scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';                    vizElement.parentNode.insertBefore(scriptElement, vizElement);                </script>
+                    </div>
+                    <div id="usageSection">
+                        <section class="text">
+                            <br><br>
+                            <p>This bar chart shows the median number of chronic conditions for subgroups of children who have and have not been in foster care. Most (67%) of the subgroups with a median of zero chronic conditions were made up of children who had been in foster care, while most (90%) of the subgroups with a median of 1.5 or more chronic conditions were made up of children who had never been in foster care.
+                            <br><br><br>
+                        </section>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        
+        <!-- <div>
+            <h2>Stacked Bar Chart iframe</h2>
+            <br><br>
+            <iframe src='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;Mi&#47;Milestone4VisualizationsChronic&#47;StackedBarChartHorizontal&#47;1_rss.png' width = '1000 px' height = '470 px'></iframe>
+        </div>
+        <br><br><br> -->
+        <section id='project4'>
+            <div id="largeMainContainer">
+                <h2>Hispanic children have more median healthcare encounters than non-Hispanic children</h2>
+                <div id="mapSection">
+                    <div class="tableau-wrapper">
+                        <div class='tableauPlaceholder' id='viz1797023713547' style='position: relative'><noscript><a href='#'><img alt='Median Healthcare Encounters by EthnicityHispanic children have more median healthcare encounters than non-Hispanic children ' src='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;Mi&#47;Milestone4VisualizationsEthnicity&#47;BarChartHispanic&#47;1_rss.png' style='border: none' /></a></noscript><object class='tableauViz'  style='display:none;'><param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' /> <param name='embed_code_version' value='3' /> <param name='site_root' value='' /><param name='name' value='Milestone4VisualizationsEthnicity&#47;BarChartHispanic' /><param name='tabs' value='no' /><param name='toolbar' value='yes' /><param name='static_image' value='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;Mi&#47;Milestone4VisualizationsEthnicity&#47;BarChartHispanic&#47;1.png' /> <param name='animate_transition' value='yes' /><param name='display_static_image' value='yes' /><param name='display_spinner' value='yes' /><param name='display_overlay' value='yes' /><param name='display_count' value='yes' /><param name='language' value='en-US' /><param name='filter' value='publish=yes' /></object></div>                <script type='text/javascript'>                    var divElement = document.getElementById('viz1797023713547');                    var vizElement = divElement.getElementsByTagName('object')[0];                    vizElement.style.width='100%';vizElement.style.height=(divElement.offsetWidth*0.75)+'px';                    var scriptElement = document.createElement('script');                    scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';                    vizElement.parentNode.insertBefore(scriptElement, vizElement);                </script>
+                    </div>
+                    <div id="usageSection">
+                        <section class="text">
+                            <br><br><br>
+                            <p>This bar chart compares the median total healthcare encounters between Hispanic and non-Hispanic children. Through a calculated field in Tableau, Ethnicity, the original race and ethnicity categories are grouped into three groups: Hispanic, Non-Hispanic (Non-Hispanic White and Non-Hispanic Black), and Other/Not Specified (all remaining categories). Hispanic children are explored more closely to see whether healthcare utilization differs by ethnicity and identify possible disparities in access/use of healthcare services. Ethnicity is displayed on the x-axis, and the bars represent the median total healthcare encounters. Labels above each bar show the median values, and the tooltips show the number of individuals represented in each group (N). The results show that Hispanic children have a median of 12.5 healthcare encounters, compared to 6 for non-Hispanic children and 5 for other ethnic groups. Overall, the chart suggests that Hispanic children have a higher median number of healthcare encounters.
+                            <br><br><br> 
+                        </section>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+
+        <!-- <div>
+            <h2>Bar Chart Hispanic iframe</h2>
+            <br><br>
+            <iframe src = 'https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;Mi&#47;Milestone4VisualizationsEthnicity&#47;BarChartHispanic&#47;1_rss.png' width = '1000 px' height = '470 px'></iframe>
+        </div>
+        <br><br><br> -->
+
+        <h2>Conclusion</h2>
+        <br><br>
+        <section class="text">
+            We observed that youth who have experienced foster care tend to have higher counts across both mental health diagnoses and median total healthcare encounters. We also found that children with a history of foster care generally endorse lifetime substance use at higher percentages, although this percentage unexpectedly drops around ages 14-16, when we might expect lifetime substance use to increase with age. Additionally, Hispanic children showed a higher median number of healthcare encounters compared to children of other ethnicities. These findings show that foster care history tends to be correlated with higher numbers of mental health diagnoses and lifetime substance use, while age and ethnicity bring to light other variations in healthcare utilization, including the higher median number of healthcare encounters among Hispanic children. These findings show the importance of consistent mental health and healthcare support for children with foster care histories, as well as substance use prevention programs, specifically for children ages 14-16. Additionally, the higher median number of healthcare encounters among Hispanic children needs to be looked into further to understand their healthcare needs and access to care.
+        </section>
+
+    </section>
+
+    <footer>
+        <br>
+        <section class="citation">
+            <p>Data from:<br><br>Beal SJ, Nause K, Greiner MV. CAREFul Publicly Available Summary Data. <br>https://www.cincinnatichildrens.org/research/divisions/f/foster-care-research-lab/projects/careful-data-dashboard. <br>Accessed on 12/07/26.</p>
+        </section>
+        <!-- <section class="text"> -->
+            <p>Website produced using <a style=color:#89cff0 href="https://github.com/jon-coder1560/software_developer_portfolio_templates/blob/main/light.css">this HTML template</a>.
+        <!-- </section> -->
+        <br>
+        <!-- <p>© 2026 Sabine Johns and Taggie Gomtsyan</p> -->
+    </footer>
+</body>
+</html>
+
