@@ -46,7 +46,14 @@
                 <!-- <p>Description of your project.</p> -->
                 <a href="#project3" class="project-btn">View</a>
             </div>
+            
+            <div class="project-card">
+                <h3>Visualization Four</h3>
+                <!-- <p>Description of your project.</p> -->
+                <a href="#project4" class="project-btn">View</a>
+            </div>
         </div>
+
     </section>
 
     <!-- <section id="contact" class="section">
@@ -55,17 +62,24 @@
     </section> -->
 
     <section class="section">
+        
         <section id='project1'>
-            <h2>Youth who have experienced foster care are more likely <br>to have higher counts of mental health diagnoses</h2>
-            <div class="tableau-wrapper-solo">
-                <div class='tableauPlaceholder' id='viz1797003751593' style='position: relative'><noscript><a href='#'><img alt='Youth who have experienced foster care are more likely to have higher counts of mental health diagnoses ' src='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;Mi&#47;Milestone4VisualizationsScatter&#47;Scatterplot&#47;1_rss.png' style='border: none' /></a></noscript><object class='tableauViz'  style='display:none;'><param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' /> <param name='embed_code_version' value='3' /> <param name='site_root' value='' /><param name='name' value='Milestone4VisualizationsScatter&#47;Scatterplot' /><param name='tabs' value='no' /><param name='toolbar' value='yes' /><param name='static_image' value='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;Mi&#47;Milestone4VisualizationsScatter&#47;Scatterplot&#47;1.png' /> <param name='animate_transition' value='yes' /><param name='display_static_image' value='yes' /><param name='display_spinner' value='yes' /><param name='display_overlay' value='yes' /><param name='display_count' value='yes' /><param name='language' value='en-US' /><param name='filter' value='publish=yes' /></object></div>                                    <script type='text/javascript'>                                            var divElement = document.getElementById('viz1797003751593');                                            var vizElement = divElement.getElementsByTagName('object')[0];                                            vizElement.style.width='100%';                        vizElement.style.height=(divElement.offsetWidth*0.75)+'px';                                            var scriptElement = document.createElement('script');                                            scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';                    vizElement.parentNode.insertBefore(scriptElement, vizElement);                                    </script>                </div>
+            <div id="largeMainContainer">
+                <h2>Youth who have experienced foster care are more likely <br>to have higher counts of mental health diagnoses</h2>
+                <div id="mapSection">
+                    <div class="tableau-wrapper">
+                        <div class='tableauPlaceholder' id='viz1797003751593' style='position: relative'><noscript><a href='#'><img alt='Youth who have experienced foster care are more likely to have higher counts of mental health diagnoses ' src='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;Mi&#47;Milestone4VisualizationsScatter&#47;Scatterplot&#47;1_rss.png' style='border: none' /></a></noscript><object class='tableauViz'  style='display:none;'><param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' /> <param name='embed_code_version' value='3' /> <param name='site_root' value='' /><param name='name' value='Milestone4VisualizationsScatter&#47;Scatterplot' /><param name='tabs' value='no' /><param name='toolbar' value='yes' /><param name='static_image' value='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;Mi&#47;Milestone4VisualizationsScatter&#47;Scatterplot&#47;1.png' /> <param name='animate_transition' value='yes' /><param name='display_static_image' value='yes' /><param name='display_spinner' value='yes' /><param name='display_overlay' value='yes' /><param name='display_count' value='yes' /><param name='language' value='en-US' /><param name='filter' value='publish=yes' /></object></div>                                    <script type='text/javascript'>                                            var divElement = document.getElementById('viz1797003751593');                                            var vizElement = divElement.getElementsByTagName('object')[0];                                            vizElement.style.width='100%';                        vizElement.style.height=(divElement.offsetWidth*0.75)+'px';                                            var scriptElement = document.createElement('script');                                            scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';                    vizElement.parentNode.insertBefore(scriptElement, vizElement);                                    </script>                </div>
+                    <div id="usageSection">
+                        <section class="text">
+                            <br><br>
+                            <p>This scatterplot shows the median number of mental health diagnoses (x-axis) alongside the median total healthcare encounters (y-axis), grouped by foster care status, which allows us to directly compare both groups and assess whether a history of foster care is associated with higher healthcare encounters and mental health burdens in order to answer our research question. Looking at the distribution, blue points (children who have never been in foster care) are more clustered at lower median counts, whereas orange points (children who have experienced foster care) are more likely to appear at higher counts. While there are some outliers (ex., blue points with high healthcare encounters), the overall pattern showcases that youth who have experienced foster care are more likely to have high counts in both variables. This can be examined more closely by toggling to focus more on the No or Yes group.</p>
+                            <br><br><br>
+                        </section>
+                    </div>
+                </div>
             </div>
-            <section class="text-solo">
-                <br><br>
-                <p>This scatterplot shows the median number of mental health diagnoses (x-axis) alongside the median total healthcare encounters (y-axis), grouped by foster care status, which allows us to directly compare both groups and assess whether a history of foster care is associated with higher healthcare encounters and mental health burdens in order to answer our research question. Looking at the distribution, blue points (children who have never been in foster care) are more clustered at lower median counts, whereas orange points (children who have experienced foster care) are more likely to appear at higher counts. While there are some outliers (ex., blue points with high healthcare encounters), the overall pattern showcases that youth who have experienced foster care are more likely to have high counts in both variables. This can be examined more closely by toggling to focus more on the No or Yes group.</p>
-                <br><br><br>
-            </section>
         </section>
+        
 
         <section id='project2'>
             <div id="largeMainContainer">
@@ -143,6 +157,12 @@
         <br><br>
         <section class="text">
             We observed that youth who have experienced foster care tend to have higher counts across both mental health diagnoses and median total healthcare encounters. We also found that children with a history of foster care generally endorse lifetime substance use at higher percentages, although this percentage unexpectedly drops around ages 14-16, when we might expect lifetime substance use to increase with age. Additionally, Hispanic children showed a higher median number of healthcare encounters compared to children of other ethnicities. These findings show that foster care history tends to be correlated with higher numbers of mental health diagnoses and lifetime substance use, while age and ethnicity bring to light other variations in healthcare utilization, including the higher median number of healthcare encounters among Hispanic children. These findings show the importance of consistent mental health and healthcare support for children with foster care histories, as well as substance use prevention programs, specifically for children ages 14-16. Additionally, the higher median number of healthcare encounters among Hispanic children needs to be looked into further to understand their healthcare needs and access to care.
+        </section>
+        <br><br>
+        <h2>Limitations</h2>
+        <br><br>
+        <section class="text">
+            Our project, however, only includes data from children in the Cincinnati area, so our findings and conclusions cannot necessarily be generalized to children in foster care from other regions. Using a more geographically diverse and larger dataset would help us better analyze how foster care history affects medical history across different population groups. Similarly, expanding our analysis beyond just focusing on Hispanic children would reveal patterns between ethnic groups that we otherwise could not identify by just highlighting this specific group, perhaps looking into differences between White and Black children. When expanding our research and analyses, we could explore relationships between variables we haven’t yet considered, such as how age and sex together relate to mental health diagnoses or healthcare encounters. It would also be helpful to create other visualizations and representations, such as heatmaps to use color intensity to highlight where healthcare utilization is highest or lowest, or box-and-whisker plots to compare the distribution of healthcare encounters between children who have experienced foster care and those who haven’t, rather than only looking at the medians of the variables.
         </section>
 
     </section>
